@@ -1,6 +1,6 @@
 # **Void Music Privacy Policy**
 
-### `Mr GwB 3604 built the Void Music app as an Open Source app. This SERVICE is provided by Mr GwB 3604 at no cost and is intended for use as is.
+### Mr GwB 3604 built the Void Music app as an Open Source app. This SERVICE is provided by Mr GwB 3604 at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
@@ -58,4 +58,4 @@ This policy is effective as of 2022-06-14
 
 Contact Us
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at Whoisgwb@gmail.com.`
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at Whoisgwb@gmail.com.
